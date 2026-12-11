@@ -42,7 +42,7 @@ A portfolio prototype for extracting, validating and organizing data from invoic
 - PDF and scanned-document extraction using OCR
 - Structured output and validation rules with human review
 - SQLite storage, Excel and JSON exports, and API integration
-- 16 automated tests passed locally; live Gemini generation still requires verification
+- 16 automated tests passed locally and in GitHub Actions; 8/8 synthetic validation scenarios matched expected outcomes. Live Gemini generation still requires verification.
 
 **Stack:** Python · Tesseract OCR · Gemini API · Pydantic · SQLite · Streamlit · FastAPI
 
