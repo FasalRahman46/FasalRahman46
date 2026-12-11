@@ -48,25 +48,27 @@ A portfolio prototype for extracting, validating and organizing data from invoic
 
 [Explore source code, synthetic evaluation results and setup instructions](https://github.com/FasalRahman46/Ai-Document-Processing).
 
-### Electronics Retail Sales & Inventory Analysis
+### [Electronics Retail Sales & Inventory Analysis](https://github.com/FasalRahman46/Electronics-Retail-Sales-Inventory)
 
-Business intelligence project focused on retail revenue, profitability, product performance and inventory monitoring through interactive dashboards.
-
-**Stack:** Power BI · Python · SQL · Excel
-
-### Employee Attendance & Payroll Analysis
-
-Workforce analytics project focused on attendance patterns, payroll expenses, overtime and departmental reporting.
+Reproducible retail analytics portfolio using synthetic 2025 UAE retail data. Includes Python ETL, SQL views, data-quality reconciliation, CSV reports, a filterable Streamlit dashboard and Power BI DAX/build instructions. Analyzed 2,400 valid sales lines; AED 7.32M synthetic revenue and 29.74% gross margin. All four automated checks passed locally and in GitHub Actions.
 
 **Stack:** Power BI · Python · SQL · Excel
 
-*The analytics projects are listed as portfolio work; repository links will be added after publication.*
+### [Employee Attendance & Payroll Analysis](https://github.com/FasalRahman46/Employee-Attendance-Payroll-Analysis)
+
+Reproducible workforce analytics portfolio covering 60 fictional employees, 15,660 attendance records, payroll reconciliation, overtime and departmental reporting. Includes Python ETL, SQLite queries, CSV summaries, an interactive Streamlit dashboard and Power BI DAX/build instructions. All four automated checks passed locally and in GitHub Actions.
+
+**Stack:** Power BI · Python · SQL · Excel
+
+*Both analytics repositories are published and use synthetic data. Native Power BI PBIX files are not included; build guides and DAX measures are provided.*
 
 ## Explore my public repositories
 
 | Repository | Focus |
 | --- | --- |
 | [DocIntel — AI Document Processing](https://github.com/FasalRahman46/Ai-Document-Processing) | OCR, Gemini integration, document validation, human review, SQLite, FastAPI and Streamlit |
+| [Electronics Retail Analytics](https://github.com/FasalRahman46/Electronics-Retail-Sales-Inventory) | Sales, inventory, profitability, Python, SQL and Streamlit |
+| [Attendance & Payroll Analytics](https://github.com/FasalRahman46/Employee-Attendance-Payroll-Analysis) | Workforce analytics, payroll reconciliation, Python, SQL and Streamlit |
 | [Attendance using Facial Recognition](https://github.com/FasalRahman46/Attendance_using_facial_recognition) | Computer vision and attendance |
 | [Traffic-Prediction](https://github.com/FasalRahman46/Traffic-Prediction) | Django traffic and weather information, secure role-based login, SQLite, Folium and GitHub Actions; 15 automated tests passed. Accident-risk prediction is disabled pending model validation. |
 | [Core](https://github.com/FasalRahman46/Core) | Additional code and projects |
