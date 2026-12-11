@@ -1,16 +1,94 @@
-## Hi there 👋
+# Hi, I'm Fasal Rahman P 👋
 
-<!--
-**FasalRahman46/FasalRahman46** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | AI & Automation | Business Intelligence**
 
-Here are some ideas to get you started:
+Dubai, United Arab Emirates · Open to opportunities in the UAE
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Email](https://img.shields.io/badge/Email-Contact%20me-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:fazalrahmanpariyarath@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-FasalRahman46-181717?style=flat-square&logo=github)](https://github.com/FasalRahman46)
+
+## About me
+
+I am a B.Tech graduate in Artificial Intelligence and Data Science with over two years of combined professional and internship experience in data analytics, SEO and applied AI. I enjoy turning raw data into actionable business insights, building interactive reports and automating repetitive data-processing tasks.
+
+My interests include business intelligence, machine learning, generative AI, intelligent document processing and practical workflow automation.
+
+## Technical skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+| Area | Skills |
+| --- | --- |
+| Data analytics | Python, SQL, Pandas, NumPy, EDA, data cleaning, validation, ETL |
+| Business intelligence | Power BI, Excel, Power Query, DAX, data modelling, Tableau, Microsoft Fabric |
+| AI & machine learning | Scikit-learn, TensorFlow, PyTorch, NLP, OpenCV, prompt engineering |
+| Automation & development | Gemini API integration, OCR, web scraping, Streamlit, FastAPI, Pydantic, SQLite, Git |
+
+## Featured portfolio projects
+
+### DocIntel — Intelligent Document Processing
+
+A portfolio prototype for extracting, validating and organizing data from invoices and other business documents.
+
+- PDF and scanned-document extraction using OCR
+- Structured output and validation rules with human review
+- SQLite storage, Excel and JSON exports, and API integration
+- 16 automated tests passed locally; live Gemini generation still requires verification
+
+**Stack:** Python · Tesseract OCR · Gemini API · Pydantic · SQLite · Streamlit · FastAPI
+
+*Portfolio project; repository not yet published on this account.*
+
+### Electronics Retail Sales & Inventory Analysis
+
+Business intelligence project focused on retail revenue, profitability, product performance and inventory monitoring through interactive dashboards.
+
+**Stack:** Power BI · Python · SQL · Excel
+
+### Employee Attendance & Payroll Analysis
+
+Workforce analytics project focused on attendance patterns, payroll expenses, overtime and departmental reporting.
+
+**Stack:** Power BI · Python · SQL · Excel
+
+*The analytics projects are listed as portfolio work; repository links will be added after publication.*
+
+## Explore my public repositories
+
+| Repository | Focus |
+| --- | --- |
+| [Attendance using Facial Recognition](https://github.com/FasalRahman46/Attendance_using_facial_recognition) | Computer vision and attendance |
+| [Traffic Prediction](https://github.com/FasalRahman46/Traffic-Prediction) | Predictive analytics |
+| [Core](https://github.com/FasalRahman46/Core) | Additional code and projects |
+
+## Professional experience
+
+| Role | Organization | Period |
+| --- | --- | --- |
+| Data Analyst & SEO Executive | Bisorto Global LLP | Feb 2026 – Nov 2026 |
+| Data Analyst | Spine Codes Solutions LLP | Sep 2025 – Feb 2026 |
+| Data Science & AI Intern | Future Optima IT Solutions | Jul 2024 – Aug 2025 |
+
+## Education
+
+**Bachelor of Technology — Artificial Intelligence and Data Science**  
+APJ Abdul Kalam Technological University, Kerala, India · 2020–2024
+
+## Let's connect
+
+I am interested in Data Analyst, Business Intelligence, AI Engineering and Automation opportunities in the UAE.
+
+- Email: [fazalrahmanpariyarath@gmail.com](mailto:fazalrahmanpariyarath@gmail.com)
+- GitHub: [FasalRahman46](https://github.com/FasalRahman46)
+
+---
+*Turning data into insights and building practical, intelligent solutions.*
