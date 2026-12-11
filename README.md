@@ -35,7 +35,7 @@ My interests include business intelligence, machine learning, generative AI, int
 
 ## Featured portfolio projects
 
-### DocIntel — Intelligent Document Processing
+### [DocIntel — Intelligent Document Processing](https://github.com/FasalRahman46/Ai-Document-Processing)
 
 A portfolio prototype for extracting, validating and organizing data from invoices and other business documents.
 
@@ -46,7 +46,7 @@ A portfolio prototype for extracting, validating and organizing data from invoic
 
 **Stack:** Python · Tesseract OCR · Gemini API · Pydantic · SQLite · Streamlit · FastAPI
 
-*Portfolio project; repository not yet published on this account.*
+[Explore source code, synthetic evaluation results and setup instructions](https://github.com/FasalRahman46/Ai-Document-Processing).
 
 ### Electronics Retail Sales & Inventory Analysis
 
@@ -66,6 +66,7 @@ Workforce analytics project focused on attendance patterns, payroll expenses, ov
 
 | Repository | Focus |
 | --- | --- |
+| [DocIntel — AI Document Processing](https://github.com/FasalRahman46/Ai-Document-Processing) | OCR, Gemini integration, document validation, human review, SQLite, FastAPI and Streamlit |
 | [Attendance using Facial Recognition](https://github.com/FasalRahman46/Attendance_using_facial_recognition) | Computer vision and attendance |
 | [Traffic-Prediction](https://github.com/FasalRahman46/Traffic-Prediction) | Django traffic and weather information, secure role-based login, SQLite, Folium and GitHub Actions; 15 automated tests passed. Accident-risk prediction is disabled pending model validation. |
 | [Core](https://github.com/FasalRahman46/Core) | Additional code and projects |
