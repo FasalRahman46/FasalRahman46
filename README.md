@@ -67,7 +67,7 @@ Workforce analytics project focused on attendance patterns, payroll expenses, ov
 | Repository | Focus |
 | --- | --- |
 | [Attendance using Facial Recognition](https://github.com/FasalRahman46/Attendance_using_facial_recognition) | Computer vision and attendance |
-| [Traffic Prediction](https://github.com/FasalRahman46/Traffic-Prediction) | Predictive analytics |
+| [Traffic-Prediction](https://github.com/FasalRahman46/Traffic-Prediction) | Django traffic and weather information, secure role-based login, SQLite, Folium and GitHub Actions; 15 automated tests passed. Accident-risk prediction is disabled pending model validation. |
 | [Core](https://github.com/FasalRahman46/Core) | Additional code and projects |
 
 ## Professional experience
