@@ -48,6 +48,12 @@ A portfolio prototype for extracting, validating and organizing data from invoic
 
 [Explore source code, synthetic evaluation results and setup instructions](https://github.com/FasalRahman46/Ai-Document-Processing).
 
+### [AI SEO Content Analyzer](https://github.com/FasalRahman46/Ai-Seo-Content-Analyzer)
+
+Local-first SEO auditing and content optimization portfolio project. Extracts metadata, headings, keywords, image alt attributes and links; provides a deterministic checklist score, optional schema-validated Gemini recommendations, competitor comparison and Excel reporting. Includes guarded public URL retrieval, offline synthetic HTML analysis and 21 automated tests passed locally. Live Gemini and live website retrieval remain unverified.
+
+**Stack:** Python · BeautifulSoup · urllib3 · Gemini API · Pydantic · Streamlit · Pandas · openpyxl
+
 ### [Electronics Retail Sales & Inventory Analysis](https://github.com/FasalRahman46/Electronics-Retail-Sales-Inventory)
 
 Reproducible retail analytics portfolio using synthetic 2025 UAE retail data. Includes Python ETL, SQL views, data-quality reconciliation, CSV reports, a filterable Streamlit dashboard and Power BI DAX/build instructions. Analyzed 2,400 valid sales lines; AED 7.32M synthetic revenue and 29.74% gross margin. All four automated checks passed locally and in GitHub Actions.
@@ -67,6 +73,7 @@ Reproducible workforce analytics portfolio covering 60 fictional employees, 15,6
 | Repository | Focus |
 | --- | --- |
 | [DocIntel — AI Document Processing](https://github.com/FasalRahman46/Ai-Document-Processing) | OCR, Gemini integration, document validation, human review, SQLite, FastAPI and Streamlit |
+| [AI SEO Content Analyzer](https://github.com/FasalRahman46/Ai-Seo-Content-Analyzer) | SEO automation, keyword analysis, Gemini integration, guarded web retrieval and Excel reporting |
 | [Electronics Retail Analytics](https://github.com/FasalRahman46/Electronics-Retail-Sales-Inventory) | Sales, inventory, profitability, Python, SQL and Streamlit |
 | [Attendance & Payroll Analytics](https://github.com/FasalRahman46/Employee-Attendance-Payroll-Analysis) | Workforce analytics, payroll reconciliation, Python, SQL and Streamlit |
 | [Attendance using Facial Recognition](https://github.com/FasalRahman46/Attendance_using_facial_recognition) | Computer vision and attendance |
