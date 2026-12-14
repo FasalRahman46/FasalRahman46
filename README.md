@@ -48,6 +48,12 @@ A portfolio prototype for extracting, validating and organizing data from invoic
 
 [Explore source code, synthetic evaluation results and setup instructions](https://github.com/FasalRahman46/Ai-Document-Processing).
 
+### [AI PDF Chat Assistant — RAG v2.0](https://github.com/FasalRahman46/Ai-Pdf-Chat-Assistant)
+
+Local-first multi-PDF question answering with page-level source citations, document chunking, SHA-256 deduplication, offline TF-IDF cosine retrieval, scanned-page Tesseract OCR and optional Gemini semantic embeddings. Validates exact source quotations and rejects fabricated citation IDs. Includes 33 locally passing automated tests and 6/6 fictional HR-policy retrieval smoke-evaluation cases. Live Gemini and interactive browser testing remain unverified.
+
+**Stack:** Python · TF-IDF · Scikit-learn · NumPy · Gemini API · pypdf · Tesseract OCR · Pydantic · Streamlit
+
 ### [AI SEO Content Analyzer](https://github.com/FasalRahman46/Ai-Seo-Content-Analyzer)
 
 Local-first SEO auditing and content optimization portfolio project. Extracts metadata, headings, keywords, image alt attributes and links; provides a deterministic checklist score, optional schema-validated Gemini recommendations, competitor comparison and Excel reporting. Includes guarded public URL retrieval, offline synthetic HTML analysis and [21 automated tests passed locally and in GitHub Actions](https://github.com/FasalRahman46/Ai-Seo-Content-Analyzer/actions/runs/49250090506); offline Excel generation verified. Live Gemini and live website retrieval remain unverified.
@@ -73,6 +79,7 @@ Reproducible workforce analytics portfolio covering 60 fictional employees, 15,6
 | Repository | Focus |
 | --- | --- |
 | [DocIntel — AI Document Processing](https://github.com/FasalRahman46/Ai-Document-Processing) | OCR, Gemini integration, document validation, human review, SQLite, FastAPI and Streamlit |
+| [AI PDF Chat Assistant — RAG](https://github.com/FasalRahman46/Ai-Pdf-Chat-Assistant) | Multi-PDF retrieval, offline TF-IDF, OCR, Gemini embeddings and citation validation |
 | [AI SEO Content Analyzer](https://github.com/FasalRahman46/Ai-Seo-Content-Analyzer) | SEO automation, keyword analysis, Gemini integration, guarded web retrieval and Excel reporting |
 | [Electronics Retail Analytics](https://github.com/FasalRahman46/Electronics-Retail-Sales-Inventory) | Sales, inventory, profitability, Python, SQL and Streamlit |
 | [Attendance & Payroll Analytics](https://github.com/FasalRahman46/Employee-Attendance-Payroll-Analysis) | Workforce analytics, payroll reconciliation, Python, SQL and Streamlit |
