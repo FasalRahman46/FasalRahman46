@@ -50,7 +50,7 @@ A portfolio prototype for extracting, validating and organizing data from invoic
 
 ### [AI SEO Content Analyzer](https://github.com/FasalRahman46/Ai-Seo-Content-Analyzer)
 
-Local-first SEO auditing and content optimization portfolio project. Extracts metadata, headings, keywords, image alt attributes and links; provides a deterministic checklist score, optional schema-validated Gemini recommendations, competitor comparison and Excel reporting. Includes guarded public URL retrieval, offline synthetic HTML analysis and 21 automated tests passed locally. Live Gemini and live website retrieval remain unverified.
+Local-first SEO auditing and content optimization portfolio project. Extracts metadata, headings, keywords, image alt attributes and links; provides a deterministic checklist score, optional schema-validated Gemini recommendations, competitor comparison and Excel reporting. Includes guarded public URL retrieval, offline synthetic HTML analysis and [21 automated tests passed locally and in GitHub Actions](https://github.com/FasalRahman46/Ai-Seo-Content-Analyzer/actions/runs/49250090506); offline Excel generation verified. Live Gemini and live website retrieval remain unverified.
 
 **Stack:** Python · BeautifulSoup · urllib3 · Gemini API · Pydantic · Streamlit · Pandas · openpyxl
 
