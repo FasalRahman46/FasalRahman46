@@ -50,7 +50,7 @@ A portfolio prototype for extracting, validating and organizing data from invoic
 
 ### [AI PDF Chat Assistant — RAG v2.0](https://github.com/FasalRahman46/Ai-Pdf-Chat-Assistant)
 
-Local-first multi-PDF question answering with page-level source citations, document chunking, SHA-256 deduplication, offline TF-IDF cosine retrieval, scanned-page Tesseract OCR and optional Gemini semantic embeddings. Validates exact source quotations and rejects fabricated citation IDs. Includes 33 locally passing automated tests and 6/6 fictional HR-policy retrieval smoke-evaluation cases. Live Gemini and interactive browser testing remain unverified.
+Local-first multi-PDF question answering with page-level source citations, document chunking, SHA-256 deduplication, offline TF-IDF cosine retrieval, scanned-page Tesseract OCR and optional Gemini semantic embeddings. Validates exact source quotations and rejects fabricated citation IDs. Includes [33 automated tests passed locally and in GitHub Actions](https://github.com/FasalRahman46/Ai-Pdf-Chat-Assistant/actions/runs/49256516791); 6/6 fictional HR-policy retrieval smoke-evaluation cases passed, including one unsupported question. Live Gemini and interactive browser testing remain unverified.
 
 **Stack:** Python · TF-IDF · Scikit-learn · NumPy · Gemini API · pypdf · Tesseract OCR · Pydantic · Streamlit
 
